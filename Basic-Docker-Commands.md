@@ -11,7 +11,7 @@
 * * **docker images**
 
 * List down all the running containers, use command
-* * **docker ps**
+* * **docker ps** (ps stands for processes)
 
 * List down all containers(even they are not running), use command
 * * **docker ps -a**
@@ -34,5 +34,5 @@
 * * **docker rm <container name>**
 
 * To delete an image, we can use:
-* * **docker rmi <image id>**
+* * **docker rmi <image id>**  (rmi stands for remove images)
 * * **docker rmi <repo:tag>**
