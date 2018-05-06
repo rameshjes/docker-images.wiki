@@ -20,13 +20,13 @@
 
 # Start/Stop Containers
 
-* To start/step containers by just running a command from there terminal, we need to specify container id as parameter
+* To start/stop containers by just running a command from there terminal, we need to specify container id as parameter
 
 * To start the container, use the command
-* * **docker start <container id> ** (This can be determined by listing all containers (docker ps -a(
+* * **docker start <container id>**  (This can be determined by listing all containers (docker ps -a(
 
 * To stop the container, use the command
-* * **docker stop <container id> **
+* * **docker stop <container id>**
 
 # Deleting Containers/Images
 
