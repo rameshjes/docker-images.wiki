@@ -2,7 +2,8 @@
 * Each application is indepdent of other applications if they are created in different containers
 
 ## Benefits of Docker over Virtual Machine
-* Image upload
+
+![Docker Vs VM](https://github.com/rameshjesswani/docker-study/blob/master/images/dockerVsVM.png)
 
 ### Explanation about Size in Docker Vs VM
 
@@ -13,16 +14,19 @@
 ### Explanation about Start-up in Docker Vs VM
 * In VM, startup takes more time because first Host OS needs to start, then Hypervisor and in the last Guest OS
 * However, in case of docker, first HOST OS needs to start and then it serves to container. As container is running on Host OS kernal
-* Image
+
+![Startup Issue Docker vs VM](https://github.com/rameshjesswani/docker-study/blob/master/images/startUpIssueVMvsDocker.png)
 
 ### Explanation about Integration in Docker Vs VM
 * Integration in VM is possible, But:
 * * Costly due to infrastrucutre requirements
 * * Not easily scalable (as for every VM, we need to setup github, jenkins, etc.)
-*Image
+
+![Integration in VMs](https://github.com/rameshjesswani/docker-study/blob/master/images/IntegrationVMs.png)
 
 * In case of Docker, integration is faster, cheap and easily scalable
-* Image
+
+![Integration Docker](https://github.com/rameshjesswani/docker-study/blob/master/images/IntegrationDocker.png)
 
 ## How Docker Works?
 
@@ -31,5 +35,6 @@
 * Containers consists of **Images**. First we build the image and then run using the **CLI client** in linux
 * Linux and Windows have different architecture of docker
 ### Docker Engine
-* Image of dockerr architecture in linux and windows
+
+![Docker In Linux And Windows](https://github.com/rameshjesswani/docker-study/blob/master/images/DockerInLinuxAndWindows.png)
 
