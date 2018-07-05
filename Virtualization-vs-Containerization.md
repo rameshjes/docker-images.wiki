@@ -3,7 +3,10 @@
 ## Virtualzation 
 * Technique of importing guest operating system on the top of the Host OS
 * Brings abstraction to the hardware
-* * **Image add**
+
+![Virtualization](https://github.com/rameshjesswani/docker-study/blob/master/images/virtual.png)
+
+
 ### Advantages
 * Multiple OS in same machine
 * Easy maintenance and recovery
@@ -18,7 +21,8 @@
 * It is technique to bring virtualization to the operating system level
 * Although it is type of virtualization
 * Brings abstraction to the software
-* * **Image add**
+
+![Containerization](https://github.com/rameshjesswani/docker-study/blob/master/images/containeriztion.png)
 
 ### Advantages over Virtualization
 * Containers on same OS kernal are lighter and smaller
