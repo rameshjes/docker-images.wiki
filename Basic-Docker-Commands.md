@@ -7,6 +7,8 @@
 
 * * Example using terminal
 
+![Docker Example using Terminal](https://github.com/rameshjesswani/docker-study/blob/master/images/docker_image.png)
+
 * To list down all the image in our system, we can give the command
 * * **docker images**
 
