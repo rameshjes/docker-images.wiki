@@ -8,7 +8,7 @@
 * These are instances of the image and they need entire packages to run the application
 * Isolated application platform
 
-* Add Image for both images and containers
+![Docker Containers and Images](https://github.com/rameshjesswani/docker-study/blob/master/images/DockerImagesAndContainers.png)
 
 # Docker Registry
 * It is a place where docker images are stored
