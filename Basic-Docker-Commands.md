@@ -46,3 +46,14 @@
 * ``` docker build . -t defacto_java:latest -f dockerfile ```
 * check images ``` docker images```
 * To run : ```docker run defacto_java```
+
+# Perform operations in docker container
+* ```docker exec -it container_id bash```
+Where ```-it``` is for interactive model
+
+# Docker Compose Commands (docker compose: activates multiple containers on one time)
+* ```docker-compose build``` (Works similar as ```docker build```)
+* ```docker-compose up``` (works similar as ```docker run```)
+* These commands are executed in the directory where ```YAML``` file is present for building the compose file
+* **To build docker image, we need docker file**
+* **To build docker compose, we need YAML file**
