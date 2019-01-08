@@ -40,5 +40,9 @@
 * * **docker rmi <repo:tag>**
 
 # Run Docker file present in local
+## First build it and then use run command 
+
 * ``` docker build . -t [tag] -f /path/to/Dockerfile```
 * ``` docker build . -t defacto_java:latest -f dockerfile ```
+* check images ``` docker images```
+* To run : ```docker run defacto_java```
