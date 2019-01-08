@@ -38,3 +38,7 @@
 * To delete an image, we can use:
 * * **docker rmi <image id>**  (rmi stands for remove images)
 * * **docker rmi <repo:tag>**
+
+# Run Docker file present in local
+* ``` docker build . -t [tag] -f /path/to/Dockerfile```
+* ``` docker build . -t defacto_java:latest -f dockerfile ```
