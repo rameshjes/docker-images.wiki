@@ -39,6 +39,10 @@
 * * **docker rmi <image id>**  (rmi stands for remove images)
 * * **docker rmi <repo:tag>**
 
+* To map port from docker image:
+``` docker run -p <HOST_PORT>:<CONTAINER:PORT> IMAGE_NAME ```
+```docker run -p 8983:8983 solr4.5```
+
 # Run Docker file present in local
 ## First build it and then use run command 
 
