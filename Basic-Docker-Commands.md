@@ -67,3 +67,7 @@ Where ```-it``` is for interactive model
 docker tag img_id(3 chars are enough) username/image_name:tag
 docker tag cff rameshkjes/solr4.5:latesh
 ```
+
+# Push docker image
+* First give your image a tag : ```docker tag image_id yourhubusername/img_name:tag_name```
+* Push image to docker: ```docker push yourhubusername/img_name```
