@@ -61,3 +61,9 @@ Where ```-it``` is for interactive model
 * These commands are executed in the directory where ```YAML``` file is present for building the compose file
 * **To build docker image, we need docker file**
 * **To build docker compose, we need YAML file**
+
+# Rename docker image
+```
+docker tag img_id(3 chars are enough) username/image_name:tag
+docker tag cff rameshkjes/solr4.5:latesh
+```
