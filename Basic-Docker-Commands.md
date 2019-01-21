@@ -71,3 +71,11 @@ docker tag cff rameshkjes/solr4.5:latesh
 # Push docker image
 * First give your image a tag : ```docker tag image_id yourhubusername/img_name:tag_name```
 * Push image to docker: ```docker push yourhubusername/img_name```
+
+# Force Docker Compose to Pull Latest Image each time when it is executed
+* ```docker-compose down``` Stops containers and removes containers, networks, volumes, and images created by up.
+
+
+```
+docker-compose down && docker-compose build --pull && docker-compose up -d
+```
