@@ -65,7 +65,7 @@ Where ```-it``` is for interactive model
 # Rename docker image
 ```
 docker tag img_id(3 chars are enough) username/image_name:tag
-docker tag cff rameshkjes/solr4.5:latesh
+docker tag cff rameshkjes/solr4.5:latest
 ```
 
 # Push docker image
@@ -79,3 +79,9 @@ docker tag cff rameshkjes/solr4.5:latesh
 ```
 docker-compose down && docker-compose build --pull && docker-compose up -d
 ```
+
+# When to use ``-rm``` while running image/container
+
+docker run -it --rm ...
+
+* Running containers with --rm flag is good for those containers that you use for very short while just to accomplish something, e.g., compile your application inside a container, or just testing something that it works, and then you are know its a short lived container and you tell your Docker daemon that once its done running, erase everything related to it and save the disk space.
