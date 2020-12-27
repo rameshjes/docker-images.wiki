@@ -37,4 +37,13 @@
 ### Docker Engine
 
 ![Docker In Linux And Windows](https://github.com/rameshjesswani/docker-study/blob/master/images/DockerInLinuxAndWindows.png)
-
+---
+# Importance Information regarding Containers
+* Containers are designed for running **specific tasks and processes**, not for hosting operating systems.
+* You create a container to serve a single unit task. **Once it completes the given task, it stops.**
+* Therefore, the **container life-cycle depends on the ongoing process** inside of it. **Once the process stops, the container stops as well.**
+* A Dockerfile defines this process.
+* **Dockerfile** is a script **made up of instructions on how to build a Docker image**.
+* In this script, there are two types of instructions that can define the process running in the container:
+* * **ENTRYPOINT**
+* * **CMD**
